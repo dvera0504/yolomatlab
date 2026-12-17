@@ -20,3 +20,7 @@ Outputs are written under `runs/asteroid/`:
 
 Metrics use a 0.20 confidence threshold and 0.50 IoU threshold. Preview predictions use a lower confidence threshold to make model output visible.
 
+
+## Faster R-CNN fine-tuning (`rcnn/`)
+
+The `rcnn/` folder fine-tunes a COCO-pretrained torchvision Faster R-CNN on the same asteroid dataset. See [`rcnn/README.md`](rcnn/README.md) for setup, installs, and how to run it.

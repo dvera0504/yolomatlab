@@ -1,0 +1,7 @@
+# Large/local files for the R-CNN project (not for GitHub)
+datasets/
+checkpoints/
+.venv/
+__pycache__/
+train_log.txt
+*.pth

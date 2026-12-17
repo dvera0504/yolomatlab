@@ -1,0 +1,9 @@
+# Versions used and tested on the original machine (Python 3.14.11, CPU only).
+# Install torch/torchvision first from the PyTorch index that matches your
+# hardware (see README.md), then: pip install -r requirements.txt
+torch==2.16.0
+torchvision==0.29.2
+pycocotools==2.0.11
+matplotlib==3.11.2
+numpy==2.5.5
+pillow==13.0.0
