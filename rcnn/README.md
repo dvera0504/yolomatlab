@@ -75,7 +75,7 @@ python -c "import torch, torchvision, pycocotools, matplotlib; print(torch.__ver
 ```
 
 ### 6. Get the dataset
-The dataset (4.1 GB, ~51,600 files) is **not** in git. A zip of it is in OneDrive:
+The dataset (~5.3 GB, ~51,600 files) is **not** in git. A zip of it is in OneDrive:
 
 `OneDrive - The University of Western Ontario\rcnn-asteroid-dataset\datasets.zip`
 
